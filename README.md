@@ -198,7 +198,8 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 ## OUTPUT
 
-<img width="1080" height="626" alt="WhatsApp Image 2026-12-01 at 2 28 19 PM" src="https://github.com/user-attachments/assets/daf8f664-f64c-4d64-9aee-5e917268e5ea" />
+<img width="1080" height="626" alt="ex 2 web" src="https://github.com/user-attachments/assets/881ff80f-c175-4efd-a247-7b28727e5cb3" />
+
 
 
 
