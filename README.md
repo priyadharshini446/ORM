@@ -1,12 +1,9 @@
 
 # Ex02 Django ORM Web Application
-## Date: 
+## Date:2/12/2026
 
 ## AIM
 To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
-
-
-
 
 ### STEP 1:
 Clone the problem from GitHub
