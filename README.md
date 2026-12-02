@@ -1,3 +1,5 @@
+<img width="1815" height="867" alt="Django Restaurant Administration Dashboard" src="https://github.com/user-attachments/assets/7c880c0f-9c21-4b11-a633-fe10e9f3c2e4" />
+
 # Ex02 Django ORM Web Application
 ## Date: 
 
@@ -57,7 +59,7 @@ class FoodItem(models.Model):
 
 ## OUTPUT
 
-Include the screenshot of your admin page.
+<img width="1815" height="867" alt="Django Restaurant Administration Dashboard" src="https://github.com/user-attachments/assets/7c880c0f-9c21-4b11-a633-fe10e9f3c2e4" />
 
 
 ## RESULT
